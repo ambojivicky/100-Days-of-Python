@@ -37,16 +37,8 @@ python tip_calculator.py
 ```
 
 ## 📷 Sample Output
+<img width="567" height="141" alt="image" src="https://github.com/user-attachments/assets/a933a310-c54f-44e9-a93a-835686cbf169" />
 
-```text
-Welcome to the Tip Calculator!
-
-What was the total bill? ₹1500
-How much tip would you like to give? 10
-How many people to split the bill? 3
-
-Each person should pay: ₹550.00
-```
 
 ## 🎯 Learning Goal
 The goal of this project was to understand Python data types, type conversion and mathematical operations by building a practical calculator.
