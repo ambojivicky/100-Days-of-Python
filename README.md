@@ -71,7 +71,7 @@ This repository represents my learning journey, mistakes, improvements, and achi
 ## 🔗 Connect With Me
 
 - **GitHub:** [My GitHub Profile](https://github.com/ambojivicky)
-- **LinkedIn:** [Add your LinkedIn Profile Link](www.linkedin.com/in/ambojivicky)
+- **LinkedIn:** [My LinkedIn Profile Link](www.linkedin.com/in/ambojivicky)
 
 ---
 
