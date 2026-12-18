@@ -28,7 +28,7 @@ My goal is to become a confident Python developer and build a strong technical p
 |---|---|---|---|
 | 01 | [Band Name Generator](Day-001-Band-Name-Generator/) | Variables, print(), input(), strings | ✅ Completed |
 | 02 | [Tip Calculator](Day-002-Tip-Calculator/) | Data types, type conversion, calculations | ✅ Completed |
-| 03 | Coming Soon | Coming Soon | ⏳ Pending |
+| 03 | [Treasure Island](Day-002-Treasure-Island/) | Conditional statements, nested if statements, logical and comparision operators | ✅ Completed |
 | 04 | Coming Soon | Coming Soon | ⏳ Pending |
 | 05 | Coming Soon | Coming Soon | ⏳ Pending |
 
@@ -46,7 +46,12 @@ My goal is to become a confident Python developer and build a strong technical p
 ├── Day-002-Tip-Calculator/
 │   ├── tip_calculator.py
 │   └── README.md
-│
+|
+├── Day-003-Treasure-Islnd
+│   ├── Treasure_island.py
+|   ├── README.md
+|
+|
 └── README.md
 ```
 
