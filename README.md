@@ -50,6 +50,7 @@ My goal is to become a confident Python developer and build a strong technical p
 ├── Day-003-Treasure-Islnd
 │   ├── Treasure_island.py
 |   ├── README.md
+|
 ├── Day-004-Rock-Paper-Scissors/
 |   ├── rock_paper_scissors.py
 |   └── README.md
