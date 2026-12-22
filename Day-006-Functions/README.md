@@ -53,6 +53,10 @@ I practised Python programming through Reeborg's World interactive challenges.
 - Using functions to organize instructions
 - Using while loops for repeated actions
 
+📷 Sample Output
+<img width="387" height="385" alt="image" src="https://github.com/user-attachments/assets/1a661a43-7162-4ed1-bc14-282f886088d7" />
+
+
 ### Practice Platform
 [Reeborg's World](https://reeborg.ca/)
 
