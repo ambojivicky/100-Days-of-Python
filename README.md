@@ -31,6 +31,7 @@ My goal is to become a confident Python developer and build a strong technical p
 | 03 | [Treasure Island](Day-002-Treasure-Island/) | Conditional statements, nested if statements, logical and comparision operators | ✅ Completed |
 | 04 | [Rock Paper Scissors](Day-004-Rock-Paper-Scissors/) | Randomisation and List | ✅ Completed |
 | 05 | [Password Generator](Day-005-Password-Generator/) | Loops | ✅ Completed |
+| 06 | [ Maze](day-006-Functions/) | Functions | ✅ Completed |
 
 *I'll update this table as I complete each project.*
 
@@ -58,6 +59,12 @@ My goal is to become a confident Python developer and build a strong technical p
 ├── Day-005-Password-Generator/
 │   ├── password_generator.py
 │   └── README.md
+├── Day-006-Python-Functions/
+|   ├── README.md
+|   ├── Reeborg-Solutions/
+│       ├── hurdles.py
+│       ├── turn_right.py
+│       └── maze.py
 |
 |
 └── README.md
