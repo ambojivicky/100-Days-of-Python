@@ -1,73 +1,129 @@
-# Day 6 - Python Functions & While Loops 🤖
+# 🐍 Day 06 – Functions, While Loops & Reeborg's World
 
-## 📌 Project Description
+## 📚 Topics Learned
 
-This is my sixth day of the 100 Days of Python challenge.
+### 1. Python Functions
+- Creating functions using `def`.
+- Calling functions.
+- Code blocks and indentation.
+- Reusing code using functions.
 
-Today, I learned about Python functions, code blocks, indentation, and while loops by solving interactive challenges using Reeborg's World.
+### 2. While Loops
+- Understanding while loops.
+- Repeating statements while a condition is true.
+- Using conditions inside loops.
+- Difference between `for` and `while` loops.
 
-The challenges helped me understand how to control a character and solve problems using programming logic.
+---
 
-## 🛠️ Technologies Used
+## 🌍 Reeborg's World Challenges
 
-- Python 3
-- Reeborg's World
+Practiced Python programming through [Reeborg's World](https://reeborg.ca/).
 
-## 📚 Concepts Learned
+### Challenges Completed
 
-- Python Functions
-- Defining Functions using `def`
-- Calling Functions
-- Code Blocks
-- Indentation
-- While Loops
-- Infinite Loops
-- Conditional Statements
-- Problem-Solving Logic
+**1. Hurdles Challenge – `Hurdles.py`**
+- Helped Reeborg cross hurdles.
+- Used functions and loops.
+- Practiced conditional statements.
 
-## 💻 What I Practised
+**2. Maze Problem – `Maze.py`**
+- Helped Reeborg find the path through a maze.
+- Used `while` loops.
+- Used `if`, `elif` and `else` conditions.
+- Practiced logical thinking and problem-solving.
 
-1. Creating and calling Python functions.
-2. Understanding code blocks and indentation.
-3. Using while loops to repeat instructions.
-4. Controlling program execution using conditions.
-5. Solving Reeborg's World challenges.
-6. Improving logical thinking through practical exercises.
+**3. Turn Right – `Turn-Right.py`**
+- Created a custom function to turn right.
+- Used the `turn_left()` function three times.
+- Learned how to reuse functions.
 
-## ▶️ How to Practise
+---
 
-1. Visit https://reeborg.ca/
-2. Open the Python world.
-3. Select the assigned challenge.
-4. Write Python instructions.
-5. Run the program and solve the challenge.
+## 🧩 Maze Problem – Example
 
-## 🧩 Reeborg's World Challenges
+**Problem:** Help Reeborg navigate through a maze and reach the goal.
 
-I practised Python programming through Reeborg's World interactive challenges.
+### Concepts Used
+- Functions
+- While loops
+- Conditional statements
+- Logical operators
+- Problem-solving
 
-### Solutions Included
-- Moving the robot to the goal
-- Turning and navigation
-- Solving hurdle challenges
-- Using functions to organize instructions
-- Using while loops for repeated actions
+**Solution:** Check `Reeborg-Solutions/Maze.py` for the Python implementation.
 
-📷 Sample Output
-<img width="387" height="385" alt="image" src="https://github.com/user-attachments/assets/1a661a43-7162-4ed1-bc14-282f886088d7" />
+---
 
+## 📂 Folder Structure
 
-### Practice Platform
-[Reeborg's World](https://reeborg.ca/)
+```text
+Day-006-Functions/
+│
+├── Reeborg-Solutions/
+│   ├── Hurdles.py
+│   ├── Maze.py
+│   └── Turn-Right.py
+│
+└── README.md
+```
 
-The Python solutions are available in the `Reeborg-Solutions` folder.
+---
 
-## 🎯 Learning Goal
+## 💻 Python Examples
 
-The goal of this day was to understand functions and while loops and learn how to use them to solve problems efficiently.
+### Function Example
 
-## 🚀 Challenge Progress
+```python
+def greet():
+    print("Hello, World!")
 
-**Day 6 of 100 Days of Python completed!**
+greet()
+```
 
-Learning new concepts, solving challenges, and improving my programming skills every day. 🐍
+**Output:**
+```text
+Hello, World!
+```
+
+### While Loop Example
+
+```python
+count = 1
+
+while count <= 5:
+    print(count)
+    count += 1
+```
+
+**Output:**
+```text
+1
+2
+3
+4
+5
+```
+
+---
+
+## 🧠 What I Learned
+
+- How to create and call functions.
+- How while loops work.
+- How to use conditions to control program execution.
+- How to solve problems using functions and loops.
+- How to approach maze and hurdle challenges.
+- How to improve logical thinking through coding practice.
+
+---
+
+## 🚀 Day 06 Progress
+
+<badge color="success">Completed</badge> **6 / 100 Days**
+
+Another day of learning, coding, and improving my Python skills!
+
+**Consistency is more important than perfection. Keep learning! 🔥**
+
+#100DaysOfPython #PythonProgramming #ReeborgsWorld #Day06
