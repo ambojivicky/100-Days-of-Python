@@ -33,6 +33,7 @@ My goal is to become a confident Python developer and build a strong technical p
 | 05 | [Password Generator](Day-005-Password-Generator/) | Loops | ✅ Completed |
 | 06 | [Maze](Day-006-Functions/) | Functions | ✅ Completed |
 | 07 | [Hungman](Day-007-Hungman/) | Functions, Loops and Lists | ✅ Completed |
+| 08 | [Caesar Cipher](Day-008-Caesar-Cipher/) | Function parameters and Caesar Clipher | ✅ Completed |
 
 *I'll update this table as I complete each project.*
 
@@ -73,7 +74,11 @@ My goal is to become a confident Python developer and build a strong technical p
 |   ├── hangman_art.py
 |   ├── hangman_words.py
 |   └── README.md
-|
+|   
+├── Day-008-Caesar-Cipher/
+|   ├── main.py
+|   ├── art.py
+|   └── README.md
 |
 └── README.md
 ```
