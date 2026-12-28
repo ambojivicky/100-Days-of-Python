@@ -81,10 +81,10 @@ My goal is to become a confident Python developer and build a strong technical p
 |   ├── art.py
 |   └── README.md
 |
-├──Day-009-Blind-Auction/
-│  ├── Blind_Auction.py
-|  ├── art.py
-|  └── README.md
+├── Day-009-Blind-Auction/
+│   ├── Blind_Auction.py
+|   ├── art.py
+|   └── README.md
 |
 └── README.md
 ```
