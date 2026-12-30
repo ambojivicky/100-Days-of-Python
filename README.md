@@ -34,7 +34,8 @@ My goal is to become a confident Python developer and build a strong technical p
 | 06 | [Maze](Day-006-Functions/) | Functions | ✅ Completed |
 | 07 | [Hungman](Day-007-Hungman/) | Functions, Loops and Lists | ✅ Completed |
 | 08 | [Caesar Cipher](Day-008-Caesar-Cipher/) | Function parameters and Caesar Clipher | ✅ Completed |
-| 09 | [Blind Aution](Day-009-Blind-Auction/) | Dictonaries and Nesting  | ✅ Completed |
+| 09 | [Blind Auction](Day-009-Blind-Auction/) | Dictonaries and Nesting  | ✅ Completed |
+| 10 | [Calculator](Day-010-Calculator/) | Functions  | ✅ Completed |
 
 *I'll update this table as I complete each project.*
 
@@ -83,6 +84,10 @@ My goal is to become a confident Python developer and build a strong technical p
 |
 ├── Day-009-Blind-Auction/
 │   ├── Blind_Auction.py
+|   ├── art.py
+|   └── README.md
+├── Day-010-Calculator/
+|   ├── Calculator.py
 |   ├── art.py
 |   └── README.md
 |
