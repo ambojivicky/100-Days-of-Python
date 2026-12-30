@@ -86,6 +86,7 @@ My goal is to become a confident Python developer and build a strong technical p
 │   ├── Blind_Auction.py
 |   ├── art.py
 |   └── README.md
+|
 ├── Day-010-Calculator/
 |   ├── Calculator.py
 |   ├── art.py
