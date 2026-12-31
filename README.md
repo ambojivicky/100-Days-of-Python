@@ -36,6 +36,7 @@ My goal is to become a confident Python developer and build a strong technical p
 | 08 | [Caesar Cipher](Day-008-Caesar-Cipher/) | Function parameters and Caesar Clipher | ✅ Completed |
 | 09 | [Blind Auction](Day-009-Blind-Auction/) | Dictonaries and Nesting  | ✅ Completed |
 | 10 | [Calculator](Day-010-Calculator/) | Functions  | ✅ Completed |
+| 11 | [Blackjack Capstone](Day-011-Blackjack-Capstone/) | All the concepts covered till today  | ✅ Completed |
 
 *I'll update this table as I complete each project.*
 
@@ -89,6 +90,11 @@ My goal is to become a confident Python developer and build a strong technical p
 |
 ├── Day-010-Calculator/
 |   ├── Calculator.py
+|   ├── art.py
+|   └── README.md
+|
+├── Day-011-Blackjack-Capstone/
+|   ├── Blackjack_capstone.py
 |   ├── art.py
 |   └── README.md
 |
